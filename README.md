@@ -1,4 +1,5 @@
 E-Commerce Sales Analysis Dashboard
+<img width="1226" height="693" alt="Dashboard image" src="https://github.com/user-attachments/assets/347e8c81-6f18-4566-8984-cc7fa91713a3" />
 
 Project Overview
 
