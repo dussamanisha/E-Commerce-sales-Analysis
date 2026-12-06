@@ -28,4 +28,41 @@ Project Workflow
 
 1. Data Collection
 2. Data Cleaning
-3. Data Transf…
+3. Data Transformation
+4. Data Analysis
+5. Data Visualization
+6. Dashboard Creation
+
+Dashboard Features
+
+- KPI Cards
+- Monthly Sales Analysis
+- Sales by Product
+- Sales by City
+- Quantity by Sales Channel
+- Quantity by Category
+- Interactive Slicers
+
+Key Findings
+
+- Electronics is the highest net-sales category.
+- Central is the leading region by net sales.
+- April is the strongest month by net sales.
+- Office Chair is the highest-selling product by net sales.
+
+Project Files
+
+- Power BI Dashboard
+- Project Documentation PDF
+- Source Excel Dataset
+- Dashboard Screenshot
+
+Conclusion
+
+This project helped me understand how to collect, clean, transform and analyze e-commerce data using Power BI. It also helped me develop practical data analysis and visualization skills.
+
+Created By
+
+Dussa Manisha
+
+Course: DBA_AI
